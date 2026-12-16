@@ -3,3 +3,7 @@ pokemons
 bulvazar
 charlie
 pikachu
+pokeball
+greatball
+ultraball
+masterball
