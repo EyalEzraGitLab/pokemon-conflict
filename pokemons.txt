@@ -2,3 +2,4 @@ pokemons
 =========
 bulvazar
 charlie
+pikachu
