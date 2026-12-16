@@ -3,3 +3,5 @@ pokemons
 bulvazar
 charlie
 pikachu
+abra
+kadabra
