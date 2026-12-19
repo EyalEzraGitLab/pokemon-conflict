@@ -3,7 +3,10 @@ pokemons
 bulvazar
 charlie
 pikachu
+abra
+kadabra
 pokeball
 greatball
 ultraball
 masterball
+pokeballs
